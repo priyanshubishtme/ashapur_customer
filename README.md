@@ -2,6 +2,10 @@
 
 Aasapure is a production-style MERN dairy ecommerce project with separate customer and admin experiences. The customer app covers signup, login, shopping, checkout, orders, subscriptions, rewards, and profile management. The admin app focuses on products, orders, customers, subscriptions, and operational visibility.
 
+**Where to start**
+
+Try the customer journey with a test account. Add a dairy product, compare one-time and recurring delivery, then check the order summary. Use test data for checkout.
+
 ## Project Overview
 
 - Customer-facing dairy catalog with cart, checkout, orders, rewards, and subscriptions
